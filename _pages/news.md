@@ -8,7 +8,7 @@ author_profile: true
 
 **[2027]** Organizing the AAG 2027 I-GUIDE Symposium on Responsible Spatial AI and Data Science (co-organizer: Wei Hu). Two papers have been accepted for the AAG Annual Meeting 2027: "Beyond the Single Dam: A Cross-Regional Benchmark for Generalisable Dam-Breach Inundation Mapping" (Zhou W, Wang S; session "Assessing & Projecting Hazard Exposure and Vulnerability") and "Curation and Harmonization of Multi-Regional Historical Flood-Depth Data" (Liu Y, Zhou W, Wang S; session "River Dynamics 1: Forms, Processes, and Observations").
 
-**[2026.12]** Presenting two posters at the AGU Fall Meeting 2026 in San Francisco, CA: "Inundation Mapping under Aging-Dam Breach Scenarios Based on Physics-Guided Deep Learning" (Zhou W, Bae SW, Merwade V, Wang S; Session NH31F) and "Observation-Based Multimodal Learning for Point-Scale Flood Peak Forecasting" (Zhou W, Wang S; Session H51Q).
+**[2026.12]** Attending the AGU Fall Meeting 2026 (7–11 December, San Francisco, CA) and presenting two posters: [Inundation mapping under aging-dam breach scenarios based on physics-guided deep learning](https://claude.ai/artifact/XuDWF7dEXMt8sk89q7qgsx) (Zhou W, Bae SW, Merwade V, Wang S; Session NH31F) and [Rapid post-event flood depth maps: one model trained on surveyed high-water marks and official USGS flood maps](https://claude.ai/artifact/5b64uh6ZUUjDxmcnLAG7vg) (Zhou W, Wang S; Session H51Q). Both posters can be viewed online through the links.
 
 ## Recent News
 

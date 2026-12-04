@@ -30,7 +30,7 @@ My research uses geospatial data science and AI to characterize flood and dam-fa
 
 ## Recent News
 
-**[2026.12]** Upcoming: presenting two posters at the AGU Fall Meeting 2026 in San Francisco, CA: "Inundation Mapping under Aging-Dam Breach Scenarios Based on Physics-Guided Deep Learning" (Session NH31F) and "Observation-Based Multimodal Learning for Point-Scale Flood Peak Forecasting" (Session H51Q).
+**[2026.12]** Attending the AGU Fall Meeting 2026 (7–11 December, San Francisco, CA) and presenting two posters: [Inundation mapping under aging-dam breach scenarios based on physics-guided deep learning](https://claude.ai/artifact/XuDWF7dEXMt8sk89q7qgsx) (Session NH31F) and [Rapid post-event flood depth maps: one model trained on surveyed high-water marks and official USGS flood maps](https://claude.ai/artifact/5b64uh6ZUUjDxmcnLAG7vg) (Session H51Q).
 
 **[2026.11]** New preprint: [Fusing Earth observation embeddings and spaceborne terrain with meteorological forcing for flood peak depth prediction from high-water marks](https://arxiv.org/abs/2611.05220) (arXiv:2611.05220).
 

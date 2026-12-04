@@ -70,8 +70,8 @@ Conference Presentations
 
 Accepted and Upcoming Presentations
 ======
-* Zhou W, Bae SW, Merwade V, Wang S. "Inundation Mapping under Aging-Dam Breach Scenarios Based on Physics-Guided Deep Learning." Poster, AGU Fall Meeting (Session NH31F), December 2026, San Francisco, CA.
-* Zhou W, Wang S. "Observation-Based Multimodal Learning for Point-Scale Flood Peak Forecasting." Poster, AGU Fall Meeting (Session H51Q), December 2026, San Francisco, CA.
+* Zhou W, Bae SW, Merwade V, Wang S. "Inundation mapping under aging-dam breach scenarios based on physics-guided deep learning." Poster, AGU Fall Meeting (Session NH31F), 7–11 December 2026, San Francisco, CA. [Poster](https://claude.ai/artifact/XuDWF7dEXMt8sk89q7qgsx)
+* Zhou W, Wang S. "Rapid post-event flood depth maps: one model trained on surveyed high-water marks and official USGS flood maps." Poster, AGU Fall Meeting (Session H51Q), 7–11 December 2026, San Francisco, CA. [Poster](https://claude.ai/artifact/5b64uh6ZUUjDxmcnLAG7vg)
 * Zhou W, Wang S. "Beyond the Single Dam: A Cross-Regional Benchmark for Generalisable Dam-Breach Inundation Mapping." Paper, session "Assessing & Projecting Hazard Exposure and Vulnerability," AAG Annual Meeting 2027.
 * Liu Y, Zhou W, Wang S. "Curation and Harmonization of Multi-Regional Historical Flood-Depth Data." Paper, session "River Dynamics 1: Forms, Processes, and Observations," AAG Annual Meeting 2027.
 
