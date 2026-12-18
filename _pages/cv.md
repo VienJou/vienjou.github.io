@@ -5,6 +5,8 @@ permalink: /cv/
 author_profile: true
 redirect_from:
   - /resume
+  - /cv-json/
+  - /resume-json
 ---
 
 {% include base_path %}
@@ -37,7 +39,7 @@ Datasets and Software
 ======
 * **Multimodal Urban Livability Evaluation Dataset and Model.** About 52,000 samples from urban areas in the Netherlands combining remote sensing imagery, digital surface models, night-light imagery, and point-of-interest text, with labels for an overall livability score and five domain scores; released with a pretrained model on [Hugging Face](https://huggingface.co/datasets/Vinjou/Multimodal_urban_livability_evaluation_dataset) (CC BY-NC 4.0). Accompanies Zhou et al., Remote Sensing of Environment (2026).
 * **Doctoral Research Data and Code.** Data and code supporting four doctoral studies on building-use classification and urban livability, archived at DANS ([DOI 10.17026/PT/VFTW9X](https://doi.org/10.17026/PT/VFTW9X)).
-* **USGS High-Water-Mark Flood Peak Dataset.** Benchmark pairing USGS high-water-mark surveys from 39 U.S. flood events with terrain, Earth observation embeddings, and meteorological forcing; under construction, with public release planned on completion.
+* **USGS High-Water-Mark Flood Peak Dataset.** Benchmark pairing USGS high-water-mark surveys from 39 U.S. flood events with terrain, Earth observation embeddings, and meteorological forcing; hosted on [Hugging Face](https://huggingface.co/datasets/Vinjou/USGS-High-Watermark-Flood-Peak) with gated access (requests are reviewed manually) while the dataset is being finalized.
 
 Teaching and Mentoring
 ======
@@ -61,6 +63,8 @@ Invited Talks and Panels
 
 Conference Presentations
 ======
+* Zhou W, Bae SW, Merwade V, Wang S. "Inundation mapping under aging-dam breach scenarios based on physics-guided deep learning." Poster, AGU Fall Meeting (Session NH31F), December 2026, San Francisco, CA. [Poster](https://claude.ai/artifact/XuDWF7dEXMt8sk89q7qgsx)
+* Zhou W, Wang S. "Rapid post-event flood depth maps: one model trained on surveyed high-water marks and official USGS flood maps." Poster, AGU Fall Meeting (Session H51Q), December 2026, San Francisco, CA. Abstract title: "Observation-Based Multimodal Learning for Point-Scale Flood Peak Forecasting." [Poster](https://claude.ai/artifact/5b64uh6ZUUjDxmcnLAG7vg)
 * Zhou W. "A Multimodal Dataset and Geospatial Deep Learning Framework for Predicting Flood Peaks." Oral, AAG 2026 Symposium on Spatial AI and Data Science, March 2026, San Francisco, CA.
 * Zhou W. "Urban Livability Evaluation Based upon Multimodal Deep Learning." Oral, AAG 2025 Symposium on Spatial AI & Data Science for Sustainability, March 2025, Detroit, MI.
 * Zhou W, Wang S. "Multimodal Deep Learning for Multi-Task Flood Peak Prediction at Extended Forecast Horizons." Poster, I-GUIDE Forum 2026 & HDR Ecosystem Conference, August 2026, Chicago, IL.
@@ -70,8 +74,6 @@ Conference Presentations
 
 Accepted and Upcoming Presentations
 ======
-* Zhou W, Bae SW, Merwade V, Wang S. "Inundation mapping under aging-dam breach scenarios based on physics-guided deep learning." Poster, AGU Fall Meeting (Session NH31F), 7–11 December 2026, San Francisco, CA. [Poster](https://claude.ai/artifact/XuDWF7dEXMt8sk89q7qgsx)
-* Zhou W, Wang S. "Rapid post-event flood depth maps: one model trained on surveyed high-water marks and official USGS flood maps." Poster, AGU Fall Meeting (Session H51Q), 7–11 December 2026, San Francisco, CA. [Poster](https://claude.ai/artifact/5b64uh6ZUUjDxmcnLAG7vg)
 * Zhou W, Wang S. "Beyond the Single Dam: A Cross-Regional Benchmark for Generalisable Dam-Breach Inundation Mapping." Paper, session "Assessing & Projecting Hazard Exposure and Vulnerability," AAG Annual Meeting 2027.
 * Liu Y, Zhou W, Wang S. "Curation and Harmonization of Multi-Regional Historical Flood-Depth Data." Paper, session "River Dynamics 1: Forms, Processes, and Observations," AAG Annual Meeting 2027.
 

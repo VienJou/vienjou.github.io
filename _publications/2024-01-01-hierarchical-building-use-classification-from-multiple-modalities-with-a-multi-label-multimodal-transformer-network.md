@@ -9,8 +9,6 @@ venue: "International Journal of Applied Earth Observation and Geoinformation"
 volume: "132"
 pages: "104038"
 doi: "10.1016/j.jag.2024.104038"
-impact_factor: "7.5"
-journal_type: "Top Journal"
 paperurl: "https://doi.org/10.1016/j.jag.2024.104038"
 citation: "Zhou W, Persello C, Stein A. Hierarchical building use classification from multiple modalities with a multi-label multimodal transformer network[J]. International Journal of Applied Earth Observation and Geoinformation, 2024, 132: 104038."
 ---

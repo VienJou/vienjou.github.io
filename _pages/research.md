@@ -11,7 +11,7 @@ My research uses geospatial data science and AI to characterize flood and dam-fa
 
 # Current Projects 
 
-- ***Dam-breach hazards and preparedness*** (NSF I-GUIDE Aging Dams Convergence Project): Leading the development of a physics-guided deep learning surrogate for dam-breach inundation mapping, trained on dam-breach inundation maps harmonized from three agencies (USACE/NID, California DSOD, and Virginia DCR), covering 1,494 dams and 1,823 breach floods ([AGU 2026 poster](https://claude.ai/artifact/XuDWF7dEXMt8sk89q7qgsx)). I also host the project's biweekly meetings of hydrologists, statisticians, GIScientists, and social scientists studying downstream vulnerability and emergency preparedness.
+- ***Dam-breach hazards and preparedness*** (NSF I-GUIDE Aging Dams Convergence Project): Leading the development of a physics-guided deep learning surrogate for dam-breach inundation mapping, using dam-breach inundation maps harmonized from three agencies (USACE/NID, California DSOD, and Virginia DCR), covering 1,494 dams and 1,823 breach floods. The model is under active development; first results on held-out dams were presented at AGU 2026 ([poster](https://claude.ai/artifact/XuDWF7dEXMt8sk89q7qgsx)). I also host the project's biweekly meetings of hydrologists, statisticians, GIScientists, and social scientists studying downstream vulnerability and emergency preparedness.
 - ***Observation-based flood-depth prediction***: Built a benchmark of USGS high-water marks from 39 U.S. flood events and a multimodal model that predicts flood peak depth ahead of the peak, evaluated on 11 held-out events including the June 2022 Montana flood ([arXiv:2611.05220](https://arxiv.org/abs/2611.05220)). Ongoing work extends the point model to rapid post-event flood depth maps, trained jointly on surveyed high-water marks and official USGS flood maps ([AGU 2026 poster](https://claude.ai/artifact/5b64uh6ZUUjDxmcnLAG7vg)).
 - ***Geospatial foundation models for urban livability***: Co-developed a framework evaluating AlphaEarth, AnySat, and TerraMind embeddings for urban livability prediction where socioeconomic data are scarce (ACM SIGSPATIAL 2026).
 - ***Hydrographic feature delineation***: Contributing to workflow and experimental design for nationwide multi-task hydrographic feature delineation using multiple geospatial data sources and foundation models.
@@ -21,28 +21,24 @@ My research uses geospatial data science and AI to characterize flood and dam-fa
 
 - ***Multimodal Urban Livability Evaluation Dataset and Model***: About 52,000 samples from urban areas in the Netherlands combining remote sensing imagery, digital surface models, night-light imagery, and point-of-interest text, with labels for an overall livability score and five domain scores. Released with a pretrained model on [Hugging Face](https://huggingface.co/datasets/Vinjou/Multimodal_urban_livability_evaluation_dataset) (CC BY-NC 4.0).
 - ***Doctoral Research Data and Code***: Data and code supporting four doctoral studies on building-use classification and urban livability, archived at DANS ([DOI 10.17026/PT/VFTW9X](https://doi.org/10.17026/PT/VFTW9X)).
-- ***USGS High-Water-Mark Flood Peak Dataset***: Benchmark pairing USGS high-water-mark surveys from 39 U.S. flood events with terrain, Earth observation embeddings, and meteorological forcing; under construction, with public release planned on completion.
+- ***USGS High-Water-Mark Flood Peak Dataset***: Benchmark pairing USGS high-water-mark surveys from 39 U.S. flood events with terrain, Earth observation embeddings, and meteorological forcing; hosted on [Hugging Face](https://huggingface.co/datasets/Vinjou/USGS-High-Watermark-Flood-Peak) with gated access (requests are reviewed manually) while the dataset is being finalized.
 
 
 # Research Areas
 
-### Urban resilience evaluation
-- ***Multi-modal Deep Learning for flood depth prediction and mapping***: Exploring how to predict flood depth according to diverse geospatial data, including time-series data. A state-of-the-art deep learning method will be proposed and evaluated.
+### Flood and dam-failure hazards
+- ***Observation-based flood depth prediction and mapping***: Multimodal deep learning models that predict flood peak depth from surveyed high-water marks, terrain, Earth observation embeddings, and meteorological time series.
+- ***Dam-breach inundation mapping***: Physics-guided deep learning surrogates for breach inundation extent, built on harmonized agency inundation maps.
 
-### Urban spatial structure and inequality analysis
-- ***Multi-modal Deep Learning for Urban Livability***: Developing comprehensive frameworks to evaluate and measure urban quality of life using multiple data sources including remote sensing, social media, and urban infrastructure data
-- ***Building Functional Analysis***: Extracting and analyzing building use patterns from various geospatial datasets to understand urban functional diversity
-- ***Urban Property Valuation***: Using machine learning and geospatial analysis to assess property values and urban development patterns
+### Buildings, urban function, and livability
+- ***Urban livability evaluation***: Multi-task multimodal deep learning that estimates livability scores from remote sensing imagery, digital surface models, night-light imagery, and point-of-interest text.
+- ***Building use classification***: Hierarchical and mixed-use building classification from satellite imagery and geospatial text.
+- ***Urban functional zones***: Delineating urban functional zones from very-high-resolution imagery.
 
-### Geospatial AI and Remote Sensing
-- ***Deep Learning Applications***: Applying multi-modal deep learning techniques to urban research problems
-- ***High-resolution Remote Sensing***: Processing and analyzing high-resolution satellite imagery for urban land use classification
-- ***Crop Mapping***: Developing automated methods for agricultural land use mapping and monitoring
-
-### Data Integration and Analysis
-- ***Geospatial Data Integration***: Combining remote sensing, GIS, and other spatial data for comprehensive urban analysis
-- ***Mixed-Use Building Classification***: Advanced methods for identifying and classifying complex urban building functions
-- ***Spatial Statistics***: Applying statistical methods to understand spatial patterns and relationships in urban environments
+### GeoAI methods and remote sensing
+- ***Multimodal geospatial data fusion***: Combining remote sensing, GIS, text, and time-series data in one model.
+- ***Geospatial foundation models***: Evaluating foundation-model embeddings for tasks where labelled or socioeconomic data are scarce.
+- ***Object-based image analysis and cropland mapping***: Scale parameter estimation, stratified classification, and farmland extraction from high-resolution imagery (earlier work).
 
 
 # Reviewer

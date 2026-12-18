@@ -12,7 +12,7 @@ site_theme               : "default" # Currently available options are "default"
 title                    : "Wen Zhou / Academic Profile"
 title_separator          : "-"
 name                     : &name "Wen Zhou"
-description              : &description "Postdoctoral scholar of University of Illinois Urbana Champaign"
+description              : &description "Postdoctoral Research Associate at the University of Illinois Urbana-Champaign"
 url                      : "https://vienjou.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "VienJou/vienjou.github.io"
@@ -25,7 +25,7 @@ author:
   avatar           : "wen-zhou-2026.jpg"
   name             : "Wen Zhou"
   pronouns         : "she/her"  
-  bio              : "Postdoctoral scholar of University of Illinois Urbana Champaign"
+  bio              : "Postdoctoral Research Associate at the University of Illinois Urbana-Champaign"
   location         : "Urbana, Illinois, US"
   employer         : "University of Illinois Urbana-Champaign"
   uri              : # URL
@@ -36,7 +36,8 @@ author:
   researchgate     : "https://www.researchgate.net/profile/Wen-Zhou-27?ev=hdr_xprf"
 
   # Social media
-  linkedin         : "https://www.linkedin.com/in/wen-zhou-46aa43331/"
+  linkedin         : "wen-zhou-46aa43331"
+  github           : "VienJou"
 
 # Publication Category - The following the list of publication categories and their headings
 publication_category:

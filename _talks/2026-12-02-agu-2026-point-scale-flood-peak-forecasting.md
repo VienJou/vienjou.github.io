@@ -11,4 +11,4 @@ session: "H51Q"
 talk_type: "Poster"
 ---
 
-Authors: Zhou W, Wang S. [View the poster online](https://claude.ai/artifact/5b64uh6ZUUjDxmcnLAG7vg).
+Authors: Zhou W, Wang S. [View the poster online](https://claude.ai/artifact/5b64uh6ZUUjDxmcnLAG7vg). Abstract title: "Observation-Based Multimodal Learning for Point-Scale Flood Peak Forecasting."
