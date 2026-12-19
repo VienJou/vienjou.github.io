@@ -10,4 +10,6 @@ venue: "IEEE Journal of Selected Topics in Applied Earth Observations and Remote
 citation: "Li M, Zhang C, Zhao W, Zhou W. Cross-Domain Urban Land Use Classification Via Scene-Wise Unsupervised Multi-Source Domain Adaptation With Transformer. IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing, 2024."
 authors: "Li M, Zhang C, Zhao W, Zhou W"
 abstract: ""
+doi: "10.1109/JSTARS.2024.3399741"
+paperurl: "https://doi.org/10.1109/JSTARS.2024.3399741"
 ---
